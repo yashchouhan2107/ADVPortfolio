@@ -383,6 +383,39 @@ footer {
     transform: translateY(0);
 }
 
+/* Contact Form Specifics */
+.contact-card {
+    padding: 4rem; 
+    text-align: left;
+}
+
+.contact-card h2 {
+    margin-bottom: 2rem;
+}
+
+.form-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1rem;
+    margin-bottom: 1rem;
+}
+
+.form-input {
+    width: 100%;
+    padding: 1rem;
+    border: 1px solid var(--glass-border);
+    background: var(--bg-primary);
+    color: var(--text-primary);
+    margin-bottom: 1rem;
+    font-family: inherit;
+    transition: border-color 0.3s ease;
+}
+
+.form-input:focus {
+    outline: none;
+    border-color: var(--accent-gold);
+}
+
 /* Responsive */
 @media (max-width: 968px) {
     #hero {
@@ -407,6 +440,14 @@ footer {
 
     #three-canvas {
         opacity: 0.5; /* Reduce distraction on mobile */
+    }
+
+    .contact-card {
+        padding: 2rem;
+    }
+
+    .form-row {
+        grid-template-columns: 1fr; /* Stack inputs on mobile */
     }
 }
 
